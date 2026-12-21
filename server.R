@@ -256,7 +256,10 @@ server <- function(input, output, session) {
             list(
               results = data.frame(
                 result = "FAIL",
-                message = paste("Screener encountered an unexpected error:", conditionMessage(e)),
+                message = paste(
+                  "Screener encountered an unexpected error:",
+                  conditionMessage(e)
+                ),
                 stage = "Unknown",
                 check = "Internal error",
                 guidance_url = NA_character_,
@@ -867,7 +870,10 @@ server <- function(input, output, session) {
               y <- data$mainFile %>%
                 filter(geographic_level %in% geographies) %>%
                 mutate(
-                  across(all_of(indicators), ~ replace(.x, .x %in% gss_symbols, NA)),
+                  across(
+                    all_of(indicators),
+                    ~ replace(.x, .x %in% gss_symbols, NA)
+                  ),
                   across(all_of(indicators), as.numeric)
                 ) %>%
                 select(time_period, indicators) %>%
@@ -1274,37 +1280,40 @@ server <- function(input, output, session) {
               return(dataset)
             }
 
-            output$geog_agg2 <- DT::renderDT(server = FALSE, {
-              req(data_geog())
+            output$geog_agg2 <- DT::renderDT(
+              server = FALSE,
+              {
+                req(data_geog())
 
-              ttt <- check_geog(data_geog()) %>% as.data.frame()
+                ttt <- check_geog(data_geog()) %>% as.data.frame()
 
-              datatable(
-                ttt,
-                rownames = FALSE,
-                style = "bootstrap",
-                extensions = "Buttons",
-                class = "table-bordered",
-                options = list(
-                  dom = "Bptl",
-                  buttons = c("csv", "copy", "colvis"),
-                  rowCallback = JS(rowCallback),
-                  initComplete = JS(
-                    "function(settings, json) {",
-                    "$(this.api().table().header()).css({'background-color': '#232628', 'color': '#c8c8c8'});",
-                    "}"
-                  ),
-                  scrollX = TRUE
-                )
-              ) %>%
-                formatStyle(
-                  "match",
-                  backgroundColor = styleEqual(
-                    c("NO MATCH", "MISSING TOTAL", "MATCH"),
-                    c("#910000", "#e87421", "#30A104")
+                datatable(
+                  ttt,
+                  rownames = FALSE,
+                  style = "bootstrap",
+                  extensions = "Buttons",
+                  class = "table-bordered",
+                  options = list(
+                    dom = "Bptl",
+                    buttons = c("csv", "copy", "colvis"),
+                    rowCallback = JS(rowCallback),
+                    initComplete = JS(
+                      "function(settings, json) {",
+                      "$(this.api().table().header()).css({'background-color': '#232628', 'color': '#c8c8c8'});",
+                      "}"
+                    ),
+                    scrollX = TRUE
                   )
-                )
-            })
+                ) %>%
+                  formatStyle(
+                    "match",
+                    backgroundColor = styleEqual(
+                      c("NO MATCH", "MISSING TOTAL", "MATCH"),
+                      c("#910000", "#e87421", "#30A104")
+                    )
+                  )
+              }
+            )
 
             #
             # # ttt <- check(data_geog)

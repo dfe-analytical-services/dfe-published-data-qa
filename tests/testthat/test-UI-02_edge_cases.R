@@ -61,10 +61,12 @@ test_that("Edge cases", {
   app$set_inputs(geog_indicator_parameter = "full_time")
   app$set_inputs(submit_geographies = "click")
 
+  app$wait_for_idle(10)
   app$expect_values(output = "geog_agg2")
 
   # Filters in 'What's in this file' (JSON 2)
   app$set_inputs(trendy_tabs = "obUnitTab")
 
-  app$expect_values(output = "tables")
+  app$wait_for_idle(10)
+  app$expect_values(output = c("geog_time_perms2", "tables"))
 })

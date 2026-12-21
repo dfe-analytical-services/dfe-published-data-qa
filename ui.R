@@ -110,7 +110,7 @@ fluidPage(
           tags$style(
             ".shiny-file-input-progress {max-width: 99.8%; padding-left: 1px}"
           ),
-          fluidRow(
+          gov_row(
             column(
               5,
               fileInput(
@@ -148,7 +148,7 @@ fluidPage(
 
         # Main panel showing results -----------------------------------------------------------------------------------
 
-        fluidRow(
+        gov_row(
           # Loading screen that appears while tests are running -----------------------------------------------------------------------------------
           shinyjs::hidden(div(
             id = "loading",
@@ -248,7 +248,7 @@ fluidPage(
                 value = "obUnitTab",
                 style = "padding-left:20px; padding-right:20px",
                 br(),
-                fluidRow(
+                gov_row(
                   column(
                     3,
                     tags$b(
@@ -271,7 +271,7 @@ fluidPage(
                   )
                 ),
                 hr(),
-                fluidRow(
+                gov_row(
                   column(
                     3,
                     tags$b("What filters are present in the data"),
@@ -292,7 +292,7 @@ fluidPage(
                   )
                 ),
                 hr(),
-                fluidRow(
+                gov_row(
                   column(
                     3,
                     tags$b("What indicators are present in the data"),
@@ -312,7 +312,7 @@ fluidPage(
                   )
                 ),
                 hr(),
-                fluidRow(
+                gov_row(
                   column(
                     3,
                     tags$b("Cells missing data"),
@@ -330,7 +330,7 @@ fluidPage(
                 ),
                 hr()
                 #
-                # fluidRow(
+                # gov_row(
                 #   column(
                 #     3,
                 #     tags$b("Filter combinations"),
@@ -353,7 +353,7 @@ fluidPage(
                 value = "indicatorsTab",
                 style = "padding-left:20px; padding-right:20px",
                 br(),
-                fluidRow(
+                gov_row(
                   column(
                     3,
                     tags$b("Indicator summary"),
@@ -366,7 +366,7 @@ fluidPage(
                   ),
                   column(
                     9,
-                    fluidRow(
+                    gov_row(
                       column(
                         4,
                         selectInput(
@@ -396,7 +396,7 @@ fluidPage(
                       )
                     )
                   ),
-                  fluidRow(
+                  gov_row(
                     column(
                       12,
                       style = "padding-left:20px; padding-right:20px",
@@ -411,7 +411,7 @@ fluidPage(
                 value = "outliersTab",
                 style = "padding-left:20px; padding-right:20px",
                 br(),
-                fluidRow(
+                gov_row(
                   column(
                     3,
                     tags$b("Year-on-year summary"),
@@ -424,7 +424,7 @@ fluidPage(
                   ),
                   column(
                     9,
-                    fluidRow(
+                    gov_row(
                       column(
                         4,
                         uiOutput("outlier_indicator_choice") %>% withSpinner()
@@ -449,7 +449,7 @@ fluidPage(
                         )
                       )
                     ),
-                    fluidRow(
+                    gov_row(
                       column(
                         4,
                         uiOutput("current_time") %>% withSpinner()
@@ -464,7 +464,7 @@ fluidPage(
                       )
                     )
                   ),
-                  fluidRow(
+                  gov_row(
                     column(
                       12,
                       style = "padding-left:20px; padding-right:20px",
@@ -479,7 +479,7 @@ fluidPage(
                 value = "geogTab",
                 style = "padding-left:20px; padding-right:20px",
                 br(),
-                fluidRow(
+                gov_row(
                   column(
                     3,
                     tags$b("Geography summary"),
@@ -489,7 +489,7 @@ fluidPage(
                   ),
                   column(
                     9,
-                    fluidRow(
+                    gov_row(
                       column(
                         4,
                         uiOutput("geog_indicator_choice") %>% withSpinner()
@@ -508,7 +508,7 @@ fluidPage(
                         )
                       )
                     )
-                    # fluidRow(
+                    # gov_row(
                     #   column(
                     #     4,
                     #     uiOutput("geog_level_choice") %>% withSpinner()
@@ -523,7 +523,7 @@ fluidPage(
                     #   )
                     # ),
                   ),
-                  fluidRow(
+                  gov_row(
                     column(
                       12,
                       style = "padding-left:20px; padding-right:20px",
