@@ -742,7 +742,7 @@
     },
     "chromote": {
       "Package": "chromote",
-      "Version": "0.5.1",
+      "Version": "0.6.0",
       "Source": "Repository",
       "Title": "Headless Chrome Web Browser Interface",
       "Authors@R": "c( person(\"Garrick\", \"Aden-Buie\", , \"garrick@posit.co\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0002-7111-0077\")), person(\"Winston\", \"Chang\", , \"winston@posit.co\", role = \"aut\"), person(\"Barret\", \"Schloerke\", , \"barret@posit.co\", role = \"aut\", comment = c(ORCID = \"0000-0001-9986-114X\")), person(\"Posit Software, PBC\", role = c(\"cph\", \"fnd\"), comment = c(ROR = \"03wc8by49\")) )",
@@ -768,21 +768,22 @@
       ],
       "Suggests": [
         "knitr",
+        "ps",
         "rmarkdown",
         "showimage",
-        "testthat (>= 3.0.0)"
+        "testthat (>= 3.2.1)"
       ],
-      "VignetteBuilder": "knitr",
-      "Config/Needs/website": "r-lib/pkgdown, rstudio/bslib",
+      "VignetteBuilder": "knitr, rmarkdown",
+      "Config/Needs/website": "r-lib/pkgdown, rstudio/bslib, brand.yml",
+      "Config/roxygen2/version": "8.1.2",
       "Config/testthat/edition": "3",
       "Config/testthat/parallel": "FALSE",
       "Config/testthat/start-first": "chromote_session",
       "Encoding": "UTF-8",
       "Language": "en-US",
-      "RoxygenNote": "7.3.2",
       "SystemRequirements": "Google Chrome or other Chromium-based browser. chromium: chromium (rpm) or chromium-browser (deb)",
       "NeedsCompilation": "no",
-      "Author": "Garrick Aden-Buie [aut, cre] (<https://orcid.org/0000-0002-7111-0077>), Winston Chang [aut], Barret Schloerke [aut] (<https://orcid.org/0000-0001-9986-114X>), Posit Software, PBC [cph, fnd] (03wc8by49)",
+      "Author": "Garrick Aden-Buie [aut, cre] (ORCID: <https://orcid.org/0000-0002-7111-0077>), Winston Chang [aut], Barret Schloerke [aut] (ORCID: <https://orcid.org/0000-0001-9986-114X>), Posit Software, PBC [cph, fnd] (ROR: <https://ror.org/03wc8by49>)",
       "Maintainer": "Garrick Aden-Buie <garrick@posit.co>",
       "Repository": "CRAN"
     },

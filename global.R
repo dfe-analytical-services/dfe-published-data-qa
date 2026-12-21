@@ -38,6 +38,7 @@ screener_result_cols <- c("result", "message", "stage", "check", "guidance_url")
 # Following are commented out as they are needed for CI / CD or commit hooks but not for running of app
 pigs_will_fly <- FALSE
 if (pigs_will_fly == TRUE) {
+  shhh(library(chromote))
   shhh(library(rsconnect))
   shhh(library(git2r))
   shhh(library(shinytest2))

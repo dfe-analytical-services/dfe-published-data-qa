@@ -827,37 +827,37 @@
       "description": {
         "Package": "chromote",
         "Title": "Headless Chrome Web Browser Interface",
-        "Version": "0.5.1",
-        "Authors@R": "c(\n    person(\"Garrick\", \"Aden-Buie\", , \"garrick@posit.co\", role = c(\"aut\", \"cre\"),\n           comment = c(ORCID = \"0000-0002-7111-0077\")),\n    person(\"Winston\", \"Chang\", , \"winston@posit.co\", role = \"aut\"),\n    person(\"Barret\", \"Schloerke\", , \"barret@posit.co\", role = \"aut\",\n           comment = c(ORCID = \"0000-0001-9986-114X\")),\n    person(\"Posit Software, PBC\", role = c(\"cph\", \"fnd\"), comment = c(ROR = \"03wc8by49\"))\n  )",
+        "Version": "0.6.0",
+        "Authors@R": "c(\n    person(\"Garrick\", \"Aden-Buie\", , \"garrick@posit.co\", role = c(\"aut\", \"cre\"),\n           comment = c(ORCID = \"0000-0002-7111-0077\")),\n    person(\"Winston\", \"Chang\", , \"winston@posit.co\", role = \"aut\"),\n    person(\"Barret\", \"Schloerke\", , \"barret@posit.co\", role = \"aut\",\n           comment = c(ORCID = \"0000-0001-9986-114X\")),\n    person(\"Posit Software, PBC\", role = c(\"cph\", \"fnd\"),\n           comment = c(ROR = \"03wc8by49\"))\n  )",
         "Description": "An implementation of the 'Chrome DevTools Protocol', for\n    controlling a headless Chrome web browser.",
         "License": "MIT + file LICENSE",
         "URL": "https://rstudio.github.io/chromote/,\nhttps://github.com/rstudio/chromote",
         "BugReports": "https://github.com/rstudio/chromote/issues",
         "Imports": "cli, curl, fastmap, jsonlite, later (>= 1.1.0), magrittr,\nprocessx, promises (>= 1.1.1), R6, rlang (>= 1.1.0), utils,\nwebsocket (>= 1.2.0), withr, zip",
-        "Suggests": "knitr, rmarkdown, showimage, testthat (>= 3.0.0)",
-        "VignetteBuilder": "knitr",
-        "Config/Needs/website": "r-lib/pkgdown, rstudio/bslib",
+        "Suggests": "knitr, ps, rmarkdown, showimage, testthat (>= 3.2.1)",
+        "VignetteBuilder": "knitr, rmarkdown",
+        "Config/Needs/website": "r-lib/pkgdown, rstudio/bslib, brand.yml",
+        "Config/roxygen2/version": "8.1.2",
         "Config/testthat/edition": "3",
         "Config/testthat/parallel": "FALSE",
         "Config/testthat/start-first": "chromote_session",
         "Encoding": "UTF-8",
         "Language": "en-US",
-        "RoxygenNote": "7.3.2",
         "SystemRequirements": "Google Chrome or other Chromium-based browser.\nchromium: chromium (rpm) or chromium-browser (deb)",
         "NeedsCompilation": "no",
-        "Packaged": "2025-04-24 03:18:21 UTC; garrick",
-        "Author": "Garrick Aden-Buie [aut, cre] (<https://orcid.org/0000-0002-7111-0077>),\n  Winston Chang [aut],\n  Barret Schloerke [aut] (<https://orcid.org/0000-0001-9986-114X>),\n  Posit Software, PBC [cph, fnd] (03wc8by49)",
+        "Packaged": "2026-12-11 22:25:51 UTC; garrick",
+        "Author": "Garrick Aden-Buie [aut, cre] (ORCID:\n    <https://orcid.org/0000-0002-7111-0077>),\n  Winston Chang [aut],\n  Barret Schloerke [aut] (ORCID: <https://orcid.org/0000-0001-9986-114X>),\n  Posit Software, PBC [cph, fnd] (ROR: <https://ror.org/03wc8by49>)",
         "Maintainer": "Garrick Aden-Buie <garrick@posit.co>",
         "Repository": "RSPM",
-        "Date/Publication": "2025-04-24 03:40:02 UTC",
-        "Built": "R 4.6.0; ; 2026-04-23 23:04:13 UTC; windows",
+        "Date/Publication": "2026-12-11 23:12:06 UTC",
+        "Built": "R 4.6.0; ; 2026-12-12 03:43:49 UTC; windows",
         "RemoteType": "standard",
         "RemoteRef": "chromote",
         "RemotePkgRef": "chromote",
         "RemoteRepos": "https://packagemanager.posit.co/cran/latest",
         "RemoteReposName": "CRAN",
         "RemotePkgPlatform": "x86_64-w64-mingw32",
-        "RemoteSha": "0.5.1"
+        "RemoteSha": "0.6.0"
       }
     },
     "cli": {
@@ -5283,7 +5283,7 @@
       "checksum": "c1d6b214017ea01fb7141a0b0e228e02"
     },
     ".Rprofile": {
-      "checksum": "91e6b863961fd0ba349c787409587c90"
+      "checksum": "ca770856fa08b62c79312580b12ada26"
     },
     "azure-pipelines-dev.yml": {
       "checksum": "fc2ef843ff5024bcba25ff84eec05f4c"
@@ -5364,7 +5364,7 @@
       "checksum": "367ad4f765039d87aac9274a9d460e9f"
     },
     "global.R": {
-      "checksum": "296f8ac489ae8e01b2b249c215dd6974"
+      "checksum": "39693620da5c45961580c0085497595c"
     },
     "google-analytics.html": {
       "checksum": "b5154a3fdf38d73d0194c2e37a2a5f47"
@@ -5391,7 +5391,7 @@
       "checksum": "0615b3e25725fd7c4b1b73801227df81"
     },
     "renv.lock": {
-      "checksum": "3a9c5ea45d3e1891af5423ee89fbcf12"
+      "checksum": "b60a617ad1d77df27e2fda8ce34e50e5"
     },
     "server.R": {
       "checksum": "79bc5715003657cfb2dea362af3ffef5"
