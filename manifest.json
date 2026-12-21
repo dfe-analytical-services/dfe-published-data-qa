@@ -5273,17 +5273,17 @@
     ".github/PULL_REQUEST_TEMPLATE.md": {
       "checksum": "cbe2be338cd6586dc070e6a77e8e69ab"
     },
-    ".github/workflows/automatedTests.yaml": {
-      "checksum": "2c619f84ca597caafd5b8e45c3da9fa4"
+    ".github/workflows/automated-tests.yaml": {
+      "checksum": "7fec9834ee9927cf76307a613d0e699e"
     },
-    ".github/workflows/deployShinyApps.yaml": {
-      "checksum": "34dd2ba59d4373f48eb261774a600db1"
+    ".github/workflows/deploy-shiny.yaml": {
+      "checksum": "703a6549e79ed4c801a2c0f1302bdc24"
     },
     ".hooks/pre-commit.R": {
       "checksum": "c1d6b214017ea01fb7141a0b0e228e02"
     },
     ".Rprofile": {
-      "checksum": "ca770856fa08b62c79312580b12ada26"
+      "checksum": "f54ead28df3c5ee0e2f4cafd64e01783"
     },
     "azure-pipelines-dev.yml": {
       "checksum": "fc2ef843ff5024bcba25ff84eec05f4c"
@@ -5359,6 +5359,9 @@
     },
     "data/ward_lad_la_pcon_hierarchy.csv": {
       "checksum": "667c7343714869a4ad4884e217112f1f"
+    },
+    "deploy-parameters.yaml": {
+      "checksum": "6bd4232618917307b1a8f3f6ca6538aa"
     },
     "DESCRIPTION": {
       "checksum": "367ad4f765039d87aac9274a9d460e9f"
