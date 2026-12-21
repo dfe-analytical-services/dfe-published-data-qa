@@ -1,24 +1,35 @@
 english_devolved_area_code,english_devolved_area_name,date_of_termination,date_of_introduction
-E61000001,Greater London Authority,,
+E06000052,Cornwall,,
+E06000060,Buckinghamshire,,
+E10000030,Surrey,,
+E10000031,Warwickshire,,
 E47000001,Greater Manchester Combined Authority,31/12/2016,
+E47000001,Greater Manchester,,31/12/2016
 E47000002,"Barnsley, Doncaster, Rotherham and Sheffield Combined Authority",31/12/2016,
+E47000002,Sheffield City Region,31/12/2021,31/12/2016
+E47000002,South Yorkshire,,31/12/2021
 E47000003,West Yorkshire Combined Authority,31/12/2016,
+E47000003,West Yorkshire,,31/12/2016
 E47000004,"Halton, Knowsley, Liverpool, St Helens, Sefton and Wirral Combined Authority",31/12/2016,
+E47000004,Liverpool City Region,,31/12/2016
 E47000005,"Durham, Gateshead, Newcastle Upon Tyne, North Tyneside, Northumberland, South Tyneside and Sunderland Combined Authority",31/12/2016,
 E47000005,North East,31/12/2018,31/12/2016
-E47000002,Sheffield City Region,31/12/2021,31/12/2016
-E47000010,North East,30/04/2024,31/12/2018
-E47000011,North of Tyne,30/04/2024,31/12/2018
-E47000001,Greater Manchester,,31/12/2016
-E47000002,South Yorkshire,,31/12/2021
-E47000003,West Yorkshire,,31/12/2016
-E47000004,Liverpool City Region,,31/12/2016
 E47000006,Tees Valley,,31/12/2016
 E47000007,West Midlands,,31/12/2016
 E47000008,Cambridgeshire and Peterborough,,03/03/2017
 E47000009,West of England,,03/03/2017
+E47000010,North East,30/04/2024,31/12/2018
+E47000011,North of Tyne,30/04/2024,31/12/2018
 E47000012,York and North Yorkshire,,01/05/2024
 E47000013,East Midlands,,01/05/2024
 E47000014,North East,,01/05/2024
-E06000052,Cornwall,,
+E47000015,Devon and Torbay,,01/05/2025
+E47000016,Hull and East Yorkshire,,01/05/2025
+E47000017,Greater Lincolnshire,,01/05/2025
+E47000018,Lancashire,,01/05/2025
+E47000019,Cheshire and Warrington,,01/12/2026
+E47000020,Cumbria,,01/12/2026
+E47000021,Sussex and Brighton,,01/12/2026
+E47000022,Hampshire and the Solent,,01/12/2026
+E61000001,Greater London Authority,,
 z,Outside of an English Devolved Area and unknown,,
